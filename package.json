@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "express": "^5.1.0",
+    "figlet": "^1.9.3"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.7.0"
+  }
+}
