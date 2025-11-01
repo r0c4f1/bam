@@ -4,6 +4,17 @@
     "figlet": "^1.9.3"
   },
   "devDependencies": {
-    "@types/figlet": "^1.7.0"
+    "@types/figlet": "^1.7.0",
+    "@types/bun": "latest"
+  },
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "name": "pruebabun",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "peerDependencies": {
+    "typescript": "5"
   }
 }
